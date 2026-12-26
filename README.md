@@ -50,9 +50,6 @@ I'm passionate about understanding how systems work, identifying security weakne
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge)
 
-## 🚀 My Projects
-
-Projects coming soon! I'm building practical Python and cybersecurity projects and documenting my learning journey.
 
 ## 📊 GitHub Statistics
 
