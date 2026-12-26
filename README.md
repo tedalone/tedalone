@@ -1,5 +1,5 @@
 
-# 👨‍💻 TED ALONE
+# 👨‍💻 teddy
 
 ### `Cybersecurity Student | Aspiring Security Researcher`
 
@@ -11,7 +11,7 @@ Cybersecurity Student | Python Developer | Tech Enthusiast
 
 ## 🧑‍💻 About Me
 
-Hello! I'm **Ted Alone**, a second-year Cybersecurity student at ETEI, Ethiopia.
+Hello! I'm **Teddy Dagnu**, a second-year Cybersecurity student at ETEI, Ethiopia.
 
 I'm passionate about understanding how systems work, identifying security weaknesses, and developing solutions that make the digital world safer.
 
