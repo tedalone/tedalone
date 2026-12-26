@@ -1,5 +1,5 @@
 
-# 👨‍💻 Teddy
+# 👨‍💻 TED ALONE
 
 ### `Cybersecurity Student | Aspiring Security Researcher`
 
@@ -11,7 +11,7 @@ Cybersecurity Student | Python Developer | Tech Enthusiast
 
 ## 🧑‍💻 About Me
 
-Hello! I'm **Teddy**, a second-year Cybersecurity student at ETEI, Ethiopia.
+Hello! I'm **Ted Alone**, a second-year Cybersecurity student at ETEI, Ethiopia.
 
 I'm passionate about understanding how systems work, identifying security weaknesses, and developing solutions that make the digital world safer.
 
@@ -42,11 +42,17 @@ I'm passionate about understanding how systems work, identifying security weakne
 | Security | Cybersecurity Fundamentals, Security Labs |
 | Tools | Git, GitHub, VS Code |
 
-## 📂 Featured Projects
+## 💻 Technologies & Tools
 
-Coming soon...
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge)
 
-I'm continuously building practical projects and documenting my learning journey.
+## 🚀 My Projects
+
+Projects coming soon! I'm building practical Python and cybersecurity projects and documenting my learning journey.
 
 ## 📊 GitHub Statistics
 
@@ -60,7 +66,16 @@ I'm continuously building practical projects and documenting my learning journey
 
 ## 🤝 Connect With Me
 
-- GitHub: [@tedalone](https://github.com/tedalone)
+<p align="left">
+  <a href="https://github.com/tedalone">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/teddy-dagnu-a015b13bb/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
+
 
 ---
 
