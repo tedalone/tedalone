@@ -57,9 +57,6 @@ I'm passionate about understanding how systems work, identifying security weakne
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tedalone&layout=compact&theme=chartreuse-dark&hide_border=true)
 
-## 🐍 Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/tedalone/tedalone/output/github-contribution-grid-snake-dark.svg)
 
 ## 🤝 Connect With Me
 
@@ -79,3 +76,16 @@ I'm passionate about understanding how systems work, identifying security weakne
 ```bash
 root@tedalone:~$ echo "Think Secure. Build Smart. Keep Learning."
 ```
+
+<h2 align="center">🐍 My GitHub Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/tedalone/tedalone/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/tedalone/tedalone/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/tedalone/tedalone/output/github-snake.svg" />
+  </picture>
+</p>
