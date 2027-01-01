@@ -1,5 +1,5 @@
 
-# 👨‍💻 teddy
+# 👨‍💻 Teddy Dagnu
 
 ### `Cybersecurity Student | Aspiring Security Researcher`
 
